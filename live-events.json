@@ -1,10 +1,299 @@
 [
     {
+        "category": "Football",
+        "event_info": {
+            "end_time": "01/12/2026 05:30:00 +0530",
+            "event_name": "DFB Pokal",
+            "start_time": "02/12/2026 01:15:00 +0530",
+            "team_a": "FC Bayern München",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2672/image",
+            "team_b": "Hertha BSC",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2528/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "streams": [
+            {
+                "drm_key": "b356506778f7e60beedce6e1736f5b76:1723237c1b84964edc29452cc4e4fca1",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghxnjtuhvt/out/v1/4a52b8bf13684e3fba3a5f62d92a9951/cenc.mpd",
+                "name": "DAZN SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "PREMIER SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "SKY SPORTS MIX AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "SKY MAIN EVENT AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "93e1d15c8dfd3e68de960641d116fbde:6904590fe67915b0efe7f617604c7ddc",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/muzlely5k1/out/v1/e6b6d6d8ffc544ed8ebbc5129ca0fb9a/cenc.mpd",
+                "name": "SKY SPORT DE - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "D SPORTS ES AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d",
+                "drm_scheme": "clearkey",
+                "link": "https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=",
+                "name": "ARENA PREMIUM AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "drm_scheme": "clearkey",
+                "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+                "name": "NOVA SPORTS CZ AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.44/hls/HYYYA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "name": "LOW SERVER",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "PLAYZTV Live [FHD]",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://in-mc-vod.fancode.com/mumbai/4250741_english_hls_3162d61c978673_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+                "name": "FANCODE [IND]",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "PREMIER UK HD",
+                "token_api": ""
+            }
+        ],
+        "title": "DFB Pokal"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "01/12/2026 05:30:00 +0530",
+            "event_name": "Coppa Italia",
+            "start_time": "02/12/2026 01:30:00 +0530",
+            "team_a": "Inter",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2697/image",
+            "team_b": "Genoa",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2713/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "streams": [
+            {
+                "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+                "name": "FUBO SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+                "name": "PREMIER SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "554e2109bb2059b55802295e8dd88c56:e01fa3e53dcc97594be5eea9364d931e",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7idkzqndkq/out/v1/f517c7f94190437b95048f3c405df1c8/cenc.mpd",
+                "name": "DAZN SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "FUBO SPORTS HD",
+                "token_api": ""
+            },
+            {
+                "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "CBS SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "D Sports ES - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "drm_scheme": "clearkey",
+                "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+                "name": "Sport CZ - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "PLAYZTV Live [FHD]",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.55/hls/HYYYAAQQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
+                "token_api": ""
+            }
+        ],
+        "title": "Coppa Italia"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "01/12/2026 05:30:00 +0530",
+            "event_name": "Premier League",
+            "start_time": "02/12/2026 01:30:00 +0530",
+            "team_a": "Coventry City",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/11/image",
+            "team_b": "Ipswich Town",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/32/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "streams": [
+            {
+                "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
+                "name": "FUBO SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "SKY SPORT PL - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+                "name": "SKY SPORTS PL FHD",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://t5.ultrastream.vip/Setanta1_La_Liga/index.m3u8?|Referer=https://foottime.top/",
+                "name": "SETANTA SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "844a5141ab7636a6b91ba19b6d790fe6:ca5b8457584c6d459592b741001f7e74",
+                "drm_scheme": "clearkey",
+                "link": "https://awslive.stan.video/out/v1/live/live-8553964B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b0f207e061a6b0f197607509cea37a9359948058434e9d9c4e799e4190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353533393634422f43454e437848443a00011170005820523b5f1aede740702b3f2239be17e3f77bf27f7321948e0f93e425919000bb7c",
+                "name": "STAN SPORTS AQ (AUS) ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "8e95fd54b69f330bb8b6413b158613ad:b7100583bef75dc1a6604a0200aeb163",
+                "drm_scheme": "clearkey",
+                "link": "https://fastlylive.stan.video/out/v1/live/live-8606970B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b0f2e95061a6b0f278d075090e962c08ede4ed4a6c499181a711b7b190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38363036393730422f43454e437848443a000111700058205b63717979fdb86ac5dcc3a13dcb535cc58927fa0aa457f4d96e6163e08a9efb",
+                "name": "STAN SPORTS 4K (AUS) ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "PLAYZTV Live [FHD]",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "Premier League | HD",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "STAN 4K ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "FUBO 4K",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "Premier League | SD",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://play.aarray.cn/rrty/hd-zh-1-4558559_gqzm.m3u8?auth_key=1796158746-0-0-88a0239d6ddc93d5ef0bb0f768447d55&token=61053f07f5183a93&device=4&platform=rrty",
+                "name": "HD SERVER",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.59/hls/T666.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "name": "LOW SERVER",
+                "token_api": ""
+            }
+        ],
+        "title": "Premier League"
+    },
+    {
         "category": "Cricket",
         "event_info": {
             "end_time": "",
             "event_name": "One Day International",
-            "start_time": "01/12/2026 13:30:00 +0530",
+            "start_time": "04/12/2026 17:00:00 +0530",
             "team_a": "South Africa",
             "team_a_flag": "https://img.sofascore.com/api/v1/team/187747/image",
             "team_b": "Bangladesh",
@@ -14,16 +303,16 @@
         "image": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
         "streams": [
             {
-                "drm_key": "1b2d04c3583cb8cd35fdf091453a9927:9584b37353992c00415eac1ae42cb3df",
+                "drm_key": "925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658",
                 "drm_scheme": "clearkey",
-                "link": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/fhmmqyl8ck/out/v1/34dd0d9326ac481e816ff0573f59be3b/cenc.mpd",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd",
                 "name": "WILLOW - AQ",
                 "token_api": ""
             },
             {
-                "drm_key": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835",
+                "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca",
                 "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
                 "name": "FANCODE - AQ",
                 "token_api": ""
             },
@@ -32,13 +321,6 @@
                 "drm_scheme": "",
                 "link": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
                 "name": "TAPMAD - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
-                "name": "TAMASHA PRO AQ ",
                 "token_api": ""
             },
             {
@@ -56,17 +338,24 @@
                 "token_api": ""
             },
             {
-                "drm_key": "1b2d04c3583cb8cd35fdf091453a9927:9584b37353992c00415eac1ae42cb3df",
+                "drm_key": "925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658",
                 "drm_scheme": "clearkey",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fhmmqyl8ck/out/v1/34dd0d9326ac481e816ff0573f59be3b/cenc.mpd",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd",
                 "name": "WILLOW S2 - AQ",
                 "token_api": ""
             },
             {
-                "drm_key": "5318e462b9e0677487cb87837f0bbdb1:4fa0fb973b95738306005f2e8591bf8e",
+                "drm_key": "286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f",
                 "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
                 "name": "FANCODE - SD",
+                "token_api": ""
+            },
+            {
+                "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "WILLOW SPORTS ",
                 "token_api": ""
             },
             {
@@ -86,21 +375,14 @@
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "https://playztv-apps.pages.dev/ptv-sports/index.m3u8",
-                "name": "T SPORTS HD",
+                "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
+                "name": "TAMASHA PRO AQ ",
                 "token_api": ""
             },
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "http://193.47.62.59/hls/RREGEGEAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-                "name": "SD STREAM",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://in-mc-vod.fancode.com/mumbai/4250651_english_hls_d4285d152438599_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+                "link": "https://in-mc-vod.fancode.com/mumbai/4250652_english_hls_f13b811eed34290_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
                 "name": "FANCODE [IND]",
                 "token_api": ""
             }
@@ -110,9 +392,9 @@
     {
         "category": "Snooker",
         "event_info": {
-            "end_time": "30/11/2026 05:30:00 +0530",
+            "end_time": "01/12/2026 05:30:00 +0530",
             "event_name": "UK Championship",
-            "start_time": "01/12/2026 00:30:00 +0530",
+            "start_time": "02/12/2026 00:30:00 +0530",
             "team_a": "SNOOKER ",
             "team_a_flag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
             "team_b": "SNOOKER",
@@ -153,13 +435,6 @@
                 "drm_key": "",
                 "drm_scheme": "",
                 "link": "http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-                "name": "SD STREAM",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "http://193.47.62.41/hls/SASASAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "name": "SD STREAM",
                 "token_api": ""
             }
@@ -1070,9 +1345,9 @@
     {
         "category": "Motorsport",
         "event_info": {
-            "end_time": "29/11/2026 05:30:00 +0530",
+            "end_time": "01/12/2026 05:30:00 +0530",
             "event_name": "MotoGP",
-            "start_time": "29/11/2026 14:30:00 +0530",
+            "start_time": "01/12/2026 18:50:00 +0530",
             "team_a": "MotoGP",
             "team_a_flag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg",
             "team_b": "MotoGP",
@@ -1082,17 +1357,17 @@
         "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiy9chJNhw1XEU4gM-u6aLV0OGAHC38TO344gN3HFWqeOk5068zqJsQOYTyud9BoDV44JPX0pT2Jr7iVFa-IHUrB80G5N76Q_jUG9qiKNF5Wehb0-DqS6tQ46OpeQFfPfq_K-6icHx6-EZxHj-9cTG5WaqhPNQcqeIOba-XGnMg7ybLyKfEIkFUH5iUg8/s1600/1000009835.png",
         "streams": [
             {
-                "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca",
-                "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-                "name": "FANCODE - AQ",
-                "token_api": ""
-            },
-            {
                 "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
                 "drm_scheme": "clearkey",
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "name": "TNT SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+                "name": "FANCODE - AQ",
                 "token_api": ""
             },
             {
@@ -1126,7 +1401,7 @@
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "https://in-mc-vod.fancode.com/mumbai/139989_english_hls_f5611b4dbb10682_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+                "link": "https://in-mc-vod.fancode.com/mumbai/4251332_english_hls_0c3421d8cf1652_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
                 "name": "FANCODE [IND]",
                 "token_api": ""
             }
@@ -1197,7 +1472,7 @@
         "event_info": {
             "end_time": "",
             "event_name": "International League T20",
-            "start_time": "01/12/2026 20:00:00 +0530",
+            "start_time": "02/12/2026 15:30:00 +0530",
             "team_a": "ILT T20",
             "team_a_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
             "team_b": "ILT T20",
@@ -1207,9 +1482,9 @@
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
         "streams": [
             {
-                "drm_key": "7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5",
+                "drm_key": "9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195",
                 "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd",
                 "name": "WILLOW - AQ",
                 "token_api": ""
             },
@@ -1251,7 +1526,7 @@
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+                "link": "https://in-mc-vod.fancode.com/mumbai/4251062_english_hls_776aa455da16757_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
                 "name": "FANCODE [IND]",
                 "token_api": ""
             }
@@ -1398,65 +1673,6 @@
         "title": "T20 International"
     },
     {
-        "category": "Rugby",
-        "event_info": {
-            "end_time": "29/11/2026 05:30:00 +0530",
-            "event_name": "Nations Championship",
-            "start_time": "29/11/2026 22:10:00 +0530",
-            "team_a": "South Africa",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/4231/image",
-            "team_b": "France",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/4224/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/34478/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "",
-                "name": "ESPN LIVE",
-                "token_api": ""
-            },
-            {
-                "drm_key": "166262f8ac8332e294a913673e0b7d37:215589e6b922279da9456bae8f950891",
-                "drm_scheme": "clearkey",
-                "link": "https://akalive.stan.video/out/v1/live/live-8628589C/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b0c5a45061a6b0c533d0750e483678c8ef2464193d2108977f472c2190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363238353839432f43454e4378414c4c3a00011170005820234f09b544d874dff66f9de2edd778eeaccac7564006f6d0afdfee8ab9f3b0ac",
-                "name": "STAN SPORTS AQ [AUS] ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "8828eee88101104595dfcfc9a7962afc:446853911ec94183d3a4a673192afd21",
-                "drm_scheme": "clearkey",
-                "link": "https://hoast-plm.shop/playztv/links.php?id=starzrugby.mpd",
-                "name": "STARZPLAY RUGBY AQ ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "http://193.47.62.55/hls/AKKKA.m3u8|referer=http://www.fawanews.sc/",
-                "name": "SD STREAM ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "",
-                "name": "PZ TV HD",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "",
-                "name": "PZ TV HD",
-                "token_api": ""
-            }
-        ],
-        "title": "Nations Championship"
-    },
-    {
         "category": "Sailing",
         "event_info": {
             "end_time": "29/11/2026 05:30:00 +0530",
@@ -1509,82 +1725,6 @@
         "title": "Rolex SailGP Championship"
     },
     {
-        "category": "Cricket",
-        "event_info": {
-            "end_time": "",
-            "event_name": "Women's Big Bash League",
-            "start_time": "01/12/2026 13:40:00 +0530",
-            "team_a": "Melbourne Renegades Women",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/274887/image",
-            "team_b": "Brisbane Heat Women",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/274884/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-        "streams": [
-            {
-                "drm_key": "5529556916ecaacca4fc0be87c6fb2e6:8426e4dba52832a2ef3072e8ec743f37",
-                "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nb14sjgwkq/out/v1/b20e9c4b2b3f4f13a89fdb1df6f1a87a/cenc.mpd",
-                "name": "WILLOW - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
-                "name": "SKY CRICKET - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-                "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "name": "WILLOW HD",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8|referer=https://tapmad.com/",
-                "name": "TAPMAD - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://in-mc-vod.fancode.com/mumbai/4250426_english_hls_755ab186bb6096_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-                "name": "FANCODE [IND]",
-                "token_api": ""
-            }
-        ],
-        "title": "Women's Big Bash League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "01/12/2026 18:30:00 +0530",
-            "team_a": "South Korea U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/22652/image",
-            "team_b": "Japan U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/22618/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "U17 World Championship"
-    },
-    {
         "category": "Football",
         "event_info": {
             "end_time": "01/12/2026 05:30:00 +0530",
@@ -1601,8 +1741,8 @@
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
+                "link": "http://193.47.62.41/hls/D888aAq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
                 "token_api": ""
             }
         ],
@@ -1621,56 +1761,16 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.41/hls/D888aA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
+                "token_api": ""
+            }
+        ],
         "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "Azerbaijan Cup",
-            "start_time": "01/12/2026 17:30:00 +0530",
-            "team_a": "Sabah FK",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/267828/image",
-            "team_b": "İmişli FK",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/452296/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/740/image/dark",
-        "streams": [],
-        "title": "Azerbaijan Cup"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "DFB Pokal",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "FC Bayern München",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2672/image",
-            "team_b": "Hertha BSC",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2528/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
-        "streams": [],
-        "title": "DFB Pokal"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "01/12/2026 15:30:00 +0530",
-            "team_a": "Vissel Kobe",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3146/image",
-            "team_b": "Newcastle Jets",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2934/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Elite"
     },
     {
         "category": "Football",
@@ -1685,40 +1785,8 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "Copa del Rey"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 00:30:00 +0530",
-            "team_a": "Leyton Orient",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/83/image",
-            "team_b": "Peterborough United",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/54/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "League One"
     },
     {
         "category": "Football",
@@ -1733,48 +1801,8 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Copa del Rey"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "Copa del Rey",
-            "start_time": "01/12/2026 23:30:00 +0530",
-            "team_a": "Antequera",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/24323/image",
-            "team_b": "Levante UD",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2849/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
         "streams": [],
         "title": "Copa del Rey"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "01/12/2026 19:00:00 +0530",
-            "team_a": "Serbia U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/22478/image",
-            "team_b": "China U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/468402/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "streams": [],
-        "title": "U17 World Championship"
     },
     {
         "category": "Football",
@@ -1789,56 +1817,8 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Burton Albion",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/134/image",
-            "team_b": "Wigan Athletic",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/49/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "DFB Pokal",
-            "start_time": "01/12/2026 22:30:00 +0530",
-            "team_a": "VfB Stuttgart",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2677/image",
-            "team_b": "SG Dynamo Dresden",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2595/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
         "streams": [],
-        "title": "DFB Pokal"
+        "title": "League One"
     },
     {
         "category": "Football",
@@ -1853,32 +1833,16 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "King's Cup",
-            "start_time": "01/12/2026 18:50:00 +0530",
-            "team_a": "Al-Taawoun",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/56021/image",
-            "team_b": "Al Wehda",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/32994/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark",
         "streams": [
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
+                "link": "http://193.47.62.41/hls/gtgtgtgta.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
                 "token_api": ""
             }
         ],
-        "title": "King's Cup"
+        "title": "League One"
     },
     {
         "category": "Football",
@@ -1893,15 +1857,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "Copa del Rey"
     },
     {
@@ -1933,7 +1889,43 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "d5a27d21b16b0c5f1be4c2639a0ef67c:82d8b4922c209e1e6d1ae430fa781d68",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgfgnbbfzp/out/v1/b7301671f51f4187ae2fb9c9a7c65467/cenc.mpd",
+                "name": "DAZN SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd",
+                "name": "SKY SPORT DE - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "D SPORTS ES AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d",
+                "drm_scheme": "clearkey",
+                "link": "https://webtvstream.bhtelecom.ba/hls15/as_premium5.mpd?n=",
+                "name": "ARENA PREMIUM AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "drm_scheme": "clearkey",
+                "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+                "name": "NOVA SPORT CZ AQ ",
+                "token_api": ""
+            }
+        ],
         "title": "DFB Pokal"
     },
     {
@@ -1949,24 +1941,23 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
+                "name": "HD STREAM ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.44/hls/HYYYAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
+                "token_api": ""
+            }
+        ],
         "title": "Copa del Rey"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "Coppa Italia",
-            "start_time": "02/12/2026 01:30:00 +0530",
-            "team_a": "Inter",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2697/image",
-            "team_b": "Genoa",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2713/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "streams": [],
-        "title": "Coppa Italia"
     },
     {
         "category": "Football",
@@ -1981,24 +1972,16 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.41/hls/D888aAqq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
+                "token_api": ""
+            }
+        ],
         "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "King's Cup",
-            "start_time": "01/12/2026 22:30:00 +0530",
-            "team_a": "Al-Nassr",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/23400/image",
-            "team_b": "Al-Kholood",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/269199/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark",
-        "streams": [],
-        "title": "King's Cup"
     },
     {
         "category": "Football",
@@ -2045,24 +2028,30 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "D Sports ES - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?|Referer=https://xlz.domainkqt.cc/",
+                "name": "HD SERVER",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.55/hls/G555AAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "name": "LOW SERVER",
+                "token_api": ""
+            }
+        ],
         "title": "U17 World Championship"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "DFB Pokal",
-            "start_time": "01/12/2026 22:30:00 +0530",
-            "team_a": "Holstein Kiel",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2573/image",
-            "team_b": "1. FC Köln",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2671/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
-        "streams": [],
-        "title": "DFB Pokal"
     },
     {
         "category": "Football",
@@ -2133,70 +2122,6 @@
         "event_info": {
             "end_time": "01/12/2026 05:30:00 +0530",
             "event_name": "Copa del Rey",
-            "start_time": "01/12/2026 23:30:00 +0530",
-            "team_a": "Reus FC Reddis",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/486292/image",
-            "team_b": "Real Racing Club",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2835/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "streams": [],
-        "title": "Copa del Rey"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "King's Cup",
-            "start_time": "01/12/2026 22:30:00 +0530",
-            "team_a": "Al-Qadsiah",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/56027/image",
-            "team_b": "Neom SC",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/530631/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark",
-        "streams": [],
-        "title": "King's Cup"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
-            "start_time": "02/12/2026 01:30:00 +0530",
-            "team_a": "Coventry City",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/11/image",
-            "team_b": "Ipswich Town",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/32/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "01/12/2026 17:45:00 +0530",
-            "team_a": "Buriram United",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/34218/image",
-            "team_b": "Kyoto Sanga FC",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3149/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "Copa del Rey",
             "start_time": "02/12/2026 01:30:00 +0530",
             "team_a": "Numancia",
             "team_a_flag": "https://img.sofascore.com/api/v1/team/2855/image",
@@ -2228,22 +2153,6 @@
         "category": "Football",
         "event_info": {
             "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "King's Cup",
-            "start_time": "01/12/2026 19:10:00 +0530",
-            "team_a": "Al Ula",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/853576/image",
-            "team_b": "Al-Ahli",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/34469/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark",
-        "streams": [],
-        "title": "King's Cup"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
             "event_name": "Copa del Rey",
             "start_time": "02/12/2026 01:30:00 +0530",
             "team_a": "FC Cartagena",
@@ -2253,7 +2162,22 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8",
+                "name": "PlayZ TV [FHD]",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.44/hls/HYYYAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
+                "token_api": ""
+            }
+        ],
         "title": "Copa del Rey"
     },
     {
@@ -2293,30 +2217,6 @@
         "event_info": {
             "end_time": "02/12/2026 05:30:00 +0530",
             "event_name": "Premier League",
-            "start_time": "03/12/2026 01:00:00 +0530",
-            "team_a": "Manchester City",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/17/image",
-            "team_b": "Leeds United",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/34/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "02/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
             "start_time": "03/12/2026 01:45:00 +0530",
             "team_a": "Aston Villa",
             "team_a_flag": "https://img.sofascore.com/api/v1/team/40/image",
@@ -2325,39 +2225,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "02/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
-            "start_time": "03/12/2026 01:00:00 +0530",
-            "team_a": "Liverpool FC",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/44/image",
-            "team_b": "Sunderland",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/41/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "Premier League"
     },
     {
@@ -2390,78 +2258,6 @@
             "end_time": "02/12/2026 05:30:00 +0530",
             "event_name": "Premier League",
             "start_time": "03/12/2026 01:00:00 +0530",
-            "team_a": "Chelsea",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/38/image",
-            "team_b": "Crystal Palace",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/7/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "02/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
-            "start_time": "03/12/2026 01:45:00 +0530",
-            "team_a": "Newcastle United",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/39/image",
-            "team_b": "Manchester United",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/35/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "02/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
-            "start_time": "03/12/2026 01:45:00 +0530",
-            "team_a": "Brentford",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/50/image",
-            "team_b": "Arsenal",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/42/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "02/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
-            "start_time": "03/12/2026 01:00:00 +0530",
             "team_a": "Hull City",
             "team_a_flag": "https://img.sofascore.com/api/v1/team/96/image",
             "team_b": "Nottingham Forest",
@@ -2469,39 +2265,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "02/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
-            "start_time": "03/12/2026 01:00:00 +0530",
-            "team_a": "Chelsea",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/38/image",
-            "team_b": "Crystal Palace",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/7/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "Premier League"
     },
     {
@@ -2517,15 +2281,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "LaLiga"
     },
     {
@@ -2556,30 +2312,6 @@
         "category": "Football",
         "event_info": {
             "end_time": "02/12/2026 05:30:00 +0530",
-            "event_name": "Premier League",
-            "start_time": "03/12/2026 01:00:00 +0530",
-            "team_a": "Chelsea",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/38/image",
-            "team_b": "Crystal Palace",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/7/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Premier League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "02/12/2026 05:30:00 +0530",
             "event_name": "Coppa Italia",
             "start_time": "03/12/2026 01:30:00 +0530",
             "team_a": "Como",
@@ -2589,136 +2321,8 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "Coppa Italia"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "Coppa Italia",
-            "start_time": "02/12/2026 01:30:00 +0530",
-            "team_a": "Inter",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2697/image",
-            "team_b": "Genoa",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2713/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "Coppa Italia"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "01/12/2026 17:45:00 +0530",
-            "team_a": "Johor Darul Ta'zim",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3327/image",
-            "team_b": "Daejeon Hana Citizen",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/7645/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "01/12/2026 17:45:00 +0530",
-            "team_a": "Beijing Guoan",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3376/image",
-            "team_b": "Ratchaburi",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/85743/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "01/12/2026 15:30:00 +0530",
-            "team_a": "Kashiwa Reysol",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3140/image",
-            "team_b": "Công An Hà Nội",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/193616/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "01/12/2026 15:30:00 +0530",
-            "team_a": "Pohang Steelers",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/7650/image",
-            "team_b": "Shanghai Port",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/41537/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "AFC Champions League Elite"
     },
     {
         "category": "Football",
@@ -2733,15 +2337,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "AFC Champions League Elite"
     },
     {
@@ -2757,15 +2353,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "AFC Champions League Two"
     },
     {
@@ -2781,15 +2369,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NBA"
     },
     {
@@ -2805,15 +2385,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NBA"
     },
     {
@@ -2829,15 +2401,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NBA"
     },
     {
@@ -2853,15 +2417,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NBA"
     },
     {
@@ -2877,15 +2433,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NBA"
     },
     {
@@ -2917,15 +2465,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NBA"
     },
     {
@@ -2941,15 +2481,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NBA"
     },
     {
@@ -2965,15 +2497,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NHL"
     },
     {
@@ -2989,15 +2513,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NHL"
     },
     {
@@ -3013,15 +2529,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NHL"
     },
     {
@@ -3053,15 +2561,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NHL"
     },
     {
@@ -3077,15 +2577,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "NHL"
     },
     {
@@ -3142,22 +2634,6 @@
             "end_time": "01/12/2026 05:30:00 +0530",
             "event_name": "League One",
             "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Cambridge United",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/63/image",
-            "team_b": "Leicester City",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/31/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
             "team_a": "Notts County",
             "team_a_flag": "https://img.sofascore.com/api/v1/team/56/image",
             "team_b": "AFC Wimbledon",
@@ -3169,8 +2645,8 @@
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
+                "link": "http://193.47.62.41/hls/gtgtgtgtaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
                 "token_api": ""
             }
         ],
@@ -3179,16 +2655,16 @@
     {
         "category": "Football",
         "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Blackpool",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/67/image",
-            "team_b": "Luton Town",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/72/image"
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Red Bull Bragantino",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1999/image",
+            "team_b": "Fluminense",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1961/image"
         },
         "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
         "streams": [
             {
                 "drm_key": "",
@@ -3198,69 +2674,21 @@
                 "token_api": ""
             }
         ],
-        "title": "League One"
+        "title": "Campeonato Brasileiro Série A"
     },
     {
         "category": "Football",
         "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Barnsley",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/23/image",
-            "team_b": "Wycombe Wanderers",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/62/image"
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Premier League",
+            "start_time": "03/12/2026 01:00:00 +0530",
+            "team_a": "Manchester City",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/17/image",
+            "team_b": "Leeds United",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/34/image"
         },
         "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Oxford United",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/95/image",
-            "team_b": "Sheffield Wednesday",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/12/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Huddersfield Town",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/59/image",
-            "team_b": "Stevenage",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/133/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Mansfield Town",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/70/image",
-            "team_b": "Stockport County",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/10/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
         "streams": [
             {
                 "drm_key": "",
@@ -3270,37 +2698,21 @@
                 "token_api": ""
             }
         ],
-        "title": "League One"
+        "title": "Premier League"
     },
     {
         "category": "Football",
         "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Burton Albion",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/134/image",
-            "team_b": "Wigan Athletic",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/49/image"
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "DFB Pokal",
+            "start_time": "02/12/2026 22:30:00 +0530",
+            "team_a": "1. FC Kaiserslautern",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2675/image",
+            "team_b": "SC Freiburg",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2538/image"
         },
         "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Plymouth Argyle",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/71/image",
-            "team_b": "Bromley",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/180/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
         "streams": [
             {
                 "drm_key": "",
@@ -3310,53 +2722,21 @@
                 "token_api": ""
             }
         ],
-        "title": "League One"
+        "title": "DFB Pokal"
     },
     {
         "category": "Football",
         "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:15:00 +0530",
-            "team_a": "Bradford City",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/22/image",
-            "team_b": "Milton Keynes Dons",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/4/image"
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Scottish Premiership",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "St. Johnstone",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2348/image",
+            "team_b": "St. Mirren",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2359/image"
         },
         "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "League One",
-            "start_time": "02/12/2026 01:30:00 +0530",
-            "team_a": "Reading",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/28/image",
-            "team_b": "Doncaster Rovers",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/84/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "streams": [],
-        "title": "League One"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "01/12/2026 18:00:00 +0530",
-            "team_a": "Australia U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/22578/image",
-            "team_b": "Senegal U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/323076/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
         "streams": [
             {
                 "drm_key": "",
@@ -3366,22 +2746,822 @@
                 "token_api": ""
             }
         ],
-        "title": "U17 World Championship"
+        "title": "Scottish Premiership"
     },
     {
         "category": "Football",
         "event_info": {
-            "end_time": "01/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "01/12/2026 18:00:00 +0530",
-            "team_a": "Mali U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/203876/image",
-            "team_b": "Dominican Republic U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/316489/image"
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Copa Argentina",
+            "start_time": "03/12/2026 04:30:00 +0530",
+            "team_a": "Boca Juniors",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3202/image",
+            "team_b": "Club Atlético Platense",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/36837/image"
         },
         "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/1024/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Copa Argentina"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Santos",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1968/image",
+            "team_b": "Botafogo",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1958/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Scottish Premiership",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "Kilmarnock",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2347/image",
+            "team_b": "Hibernian",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2354/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Scottish Premiership"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Premier League",
+            "start_time": "03/12/2026 01:45:00 +0530",
+            "team_a": "Brentford",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/50/image",
+            "team_b": "Arsenal",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/42/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Premier League"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Scottish Premiership",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "Dundee FC",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2357/image",
+            "team_b": "Celtic",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2352/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
         "streams": [],
-        "title": "U17 World Championship"
+        "title": "Scottish Premiership"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "DFB Pokal",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "Eintracht Frankfurt",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2674/image",
+            "team_b": "Borussia Dortmund",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2673/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "DFB Pokal"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Vasco da Gama",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1974/image",
+            "team_b": "Vitória",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1962/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 00:30:00 +0530",
+            "team_a": "Cultural Leonesa",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2868/image",
+            "team_b": "CD Castellón",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/5067/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Palmeiras",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1963/image",
+            "team_b": "Coritiba",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1982/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Premier League",
+            "start_time": "03/12/2026 01:45:00 +0530",
+            "team_a": "Newcastle United",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/39/image",
+            "team_b": "Manchester United",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/35/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Premier League"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 00:30:00 +0530",
+            "team_a": "Almería",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2858/image",
+            "team_b": "Granada",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/33779/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "MLS",
+            "start_time": "03/12/2026 05:30:00 +0530",
+            "team_a": "New England Revolution",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2511/image",
+            "team_b": "Philadelphia Union",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/39833/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "MLS"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "02/12/2026 23:30:00 +0530",
+            "team_a": "UE Sant Andreu",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/24363/image",
+            "team_b": "Eibar",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2839/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Cruzeiro",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1954/image",
+            "team_b": "Internacional",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1966/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 01:30:00 +0530",
+            "team_a": "Sestao River",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/24364/image",
+            "team_b": "Villarreal",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2819/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Scottish Premiership",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "Heart of Midlothian",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2353/image",
+            "team_b": "Aberdeen",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2355/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Scottish Premiership"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "02/12/2026 23:00:00 +0530",
+            "team_a": "AD Ceuta",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2869/image",
+            "team_b": "Cádiz",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/4488/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Grêmio",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/5926/image",
+            "team_b": "Mirassol",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/21982/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Flamengo",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/5981/image",
+            "team_b": "Chapecoense",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/21845/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "DFB Pokal",
+            "start_time": "02/12/2026 22:30:00 +0530",
+            "team_a": "Bayer 04 Leverkusen",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2681/image",
+            "team_b": "RB Leipzig",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/36360/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "DFB Pokal"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Premier League",
+            "start_time": "03/12/2026 01:00:00 +0530",
+            "team_a": "Chelsea",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/38/image",
+            "team_b": "Crystal Palace",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/7/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "streams": [],
+        "title": "Premier League"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 00:30:00 +0530",
+            "team_a": "CE Sabadell",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/24335/image",
+            "team_b": "Sporting Gijón",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2852/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "02/12/2026 23:30:00 +0530",
+            "team_a": "Club Portugalete",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/25403/image",
+            "team_b": "Deportivo de A Coruña",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2832/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 01:30:00 +0530",
+            "team_a": "Rayo Majadahonda",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/202074/image",
+            "team_b": "Mallorca",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2826/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Scottish Premiership",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "Rangers",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2351/image",
+            "team_b": "Dundee United",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2349/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "streams": [],
+        "title": "Scottish Premiership"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 00:30:00 +0530",
+            "team_a": "CD Eldense",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/47321/image",
+            "team_b": "CD Tenerife",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2822/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Remo",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2012/image",
+            "team_b": "Corinthians",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1957/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Scottish Premiership",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "Falkirk FC",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2363/image",
+            "team_b": "Motherwell",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2346/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "streams": [],
+        "title": "Scottish Premiership"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Bahia",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1955/image",
+            "team_b": "Atlético Mineiro",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1977/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 01:30:00 +0530",
+            "team_a": "Arosa SC",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/263549/image",
+            "team_b": "Celta Vigo",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2821/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Premier League",
+            "start_time": "03/12/2026 01:00:00 +0530",
+            "team_a": "Liverpool FC",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/44/image",
+            "team_b": "Sunderland",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/41/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "streams": [],
+        "title": "Premier League"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 00:30:00 +0530",
+            "team_a": "Zamora CF",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/24379/image",
+            "team_b": "Real Valladolid",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2831/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Campeonato Brasileiro Série A",
+            "start_time": "03/12/2026 06:00:00 +0530",
+            "team_a": "Athletico",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1967/image",
+            "team_b": "São Paulo",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1981/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "streams": [],
+        "title": "Campeonato Brasileiro Série A"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Premier League",
+            "start_time": "03/12/2026 01:45:00 +0530",
+            "team_a": "Bournemouth",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/60/image",
+            "team_b": "Brighton & Hove Albion",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/30/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "streams": [],
+        "title": "Premier League"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "Copa del Rey",
+            "start_time": "03/12/2026 00:30:00 +0530",
+            "team_a": "Mirandés",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/35092/image",
+            "team_b": "Leganés",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2845/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "streams": [],
+        "title": "Copa del Rey"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "02/12/2026 05:30:00 +0530",
+            "event_name": "DFB Pokal",
+            "start_time": "03/12/2026 01:15:00 +0530",
+            "team_a": "VfL Bochum 1848",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/2542/image",
+            "team_b": "FC Augsburg",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/2600/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "streams": [],
+        "title": "DFB Pokal"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "03/12/2026 05:30:00 +0530",
+            "event_name": "Liga MX, Apertura",
+            "start_time": "03/12/2026 07:30:00 +0530",
+            "team_a": "CD Toluca",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1931/image",
+            "team_b": "Cruz Azul",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/1947/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+        "streams": [],
+        "title": "Liga MX, Apertura"
+    },
+    {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "Women's Big Bash League",
+            "start_time": "03/12/2026 13:40:00 +0530",
+            "team_a": "Perth Scorchers Women",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/274890/image",
+            "team_b": "Brisbane Heat Women",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/274884/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+        "streams": [],
+        "title": "Women's Big Bash League"
+    },
+    {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "Sheffield Shield",
+            "start_time": "03/12/2026 05:00:00 +0530",
+            "team_a": "New South Wales",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/187751/image",
+            "team_b": "Western Australia",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/187752/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
+        "streams": [],
+        "title": "Sheffield Shield"
+    },
+    {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "Sheffield Shield",
+            "start_time": "03/12/2026 05:30:00 +0530",
+            "team_a": "South Australia",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/187750/image",
+            "team_b": "Tasmania",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/187748/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Sheffield Shield"
+    },
+    {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "Sheffield Shield",
+            "start_time": "03/12/2026 05:00:00 +0530",
+            "team_a": "Victoria",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/187749/image",
+            "team_b": "Queensland",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/187753/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
+        "streams": [],
+        "title": "Sheffield Shield"
     }
 ]
