@@ -1085,6 +1085,79 @@
         "title": "QUEENSBERRY"
     },
     {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "International League T20",
+            "start_time": "08/12/2026 20:00:00 +0530",
+            "team_a": "ILT T20",
+            "team_a_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+            "team_b": "ILT T20",
+            "team_b_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10"
+        },
+        "id": 1,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+        "streams": [
+            {
+                "drm_key": "be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd",
+                "name": "WILLOW - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+                "name": "TNT SPORTS AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+                "name": "FANCODE - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
+                "name": "TAMASHA PRO AQ ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+                "name": "UNITE8 HIN HD",
+                "token_api": ""
+            },
+            {
+                "drm_key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735",
+                "drm_scheme": "clearkey",
+                "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+                "name": "ZEE ZEST IN",
+                "token_api": ""
+            },
+            {
+                "drm_key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f",
+                "drm_scheme": "clearkey",
+                "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+                "name": "UNITE8 SPORTS IN",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://in-mc-vod.fancode.com/mumbai/4251070_english_hls_97b21e7b6920988_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+                "name": "FANCODE [IND]",
+                "token_api": ""
+            }
+        ],
+        "title": "International League T20"
+    },
+    {
         "category": "Mixed Martial Arts",
         "event_info": {
             "end_time": "05/12/2026 05:30:00 +0530",
@@ -1462,181 +1535,6 @@
         "category": "Cricket",
         "event_info": {
             "end_time": "",
-            "event_name": "One Day International",
-            "start_time": "07/12/2026 17:00:00 +0530",
-            "team_a": "South Africa",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/187747/image",
-            "team_b": "Bangladesh",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/187744/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "streams": [
-            {
-                "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-                "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-                "name": "FANCODE - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8|referer=https://tapmad.com/",
-                "name": "TAPMAD - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-                "name": "SKY CRICKET - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
-                "drm_scheme": "clearkey",
-                "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-                "name": "EUROSPORT - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "2b389be4a8512cb11cd5d14711717773:47152da11c56151a05e42e5e6eddb1ee",
-                "drm_scheme": "clearkey",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd",
-                "name": "WILLOW S2 - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://live.msnetworks.net/a-sports/master.m3u8",
-                "name": "A SPORTS - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8?",
-                "name": "T SPORTS HD",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8?",
-                "name": "A SPORTS HD",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
-                "name": "TAMASHA PRO AQ ",
-                "token_api": ""
-            }
-        ],
-        "title": "One Day International"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "Liga MX, Apertura",
-            "start_time": "07/12/2026 07:37:00 +0530",
-            "team_a": "CD Guadalajara",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/1938/image",
-            "team_b": "CF Monterrey",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/1932/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-        "streams": [],
-        "title": "Liga MX, Apertura"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "06/12/2026 05:30:00 +0530",
-            "event_name": "LaLiga",
-            "start_time": "07/12/2026 01:30:00 +0530",
-            "team_a": "Atlético Madrid",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2836/image",
-            "team_b": "Real Betis",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2816/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "streams": [],
-        "title": "LaLiga"
-    },
-    {
-        "category": "Cricket",
-        "event_info": {
-            "end_time": "",
-            "event_name": "Mens CWC Qualifiers Playoff",
-            "start_time": "07/12/2026 08:45:00 +0530",
-            "team_a": "Kuwait",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/187773/image",
-            "team_b": "Jersey",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/199277/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-        "streams": [
-            {
-                "drm_key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-                "drm_scheme": "clearkey",
-                "link": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796655333~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=03c86b5b74cd7b088da09e21c4eb672bcf3212a373dd1e1ac78b60fcfbe3ec0a/manifest.mpd?vcfilter=bbc6b4a5-14d3-4099-92d9-366feda885fa|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-                "name": "ICCTV AQ ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://in-mc-vod.fancode.com/mumbai/4251180_english_hls_61f6d52ef065214_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-                "name": "FANCODE [IND]",
-                "token_api": ""
-            }
-        ],
-        "title": "Mens CWC Qualifiers Playoff"
-    },
-    {
-        "category": "Cricket",
-        "event_info": {
-            "end_time": "",
-            "event_name": "Mens CWC Qualifiers Playoff",
-            "start_time": "07/12/2026 08:45:00 +0530",
-            "team_a": "Canada",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/189195/image",
-            "team_b": "United Arab Emirates",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/187771/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-        "streams": [],
-        "title": "Mens CWC Qualifiers Playoff"
-    },
-    {
-        "category": "Cricket",
-        "event_info": {
-            "end_time": "",
-            "event_name": "One Day International U19",
-            "start_time": "07/12/2026 09:30:00 +0530",
-            "team_a": "Pakistan Under-19",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/213104/image",
-            "team_b": "England Under-19",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/213107/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/11325/image/dark",
-        "streams": [],
-        "title": "One Day International U19"
-    },
-    {
-        "category": "Cricket",
-        "event_info": {
-            "end_time": "",
             "event_name": "Big Bash League",
             "start_time": "12/12/2026 14:40:00 +0530",
             "team_a": "Melbourne Renegades",
@@ -1646,15 +1544,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "Big Bash League"
     },
     {
@@ -1670,56 +1560,30 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/19/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+                "name": "TNT SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "http://193.47.62.50/hls/HYHYHYQQQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+                "name": "TAPMAD - AQ",
+                "token_api": ""
+            }
+        ],
         "title": "FA Cup"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "07/12/2026 23:45:00 +0530",
-            "team_a": "Esteghlal FC",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/34316/image",
-            "team_b": "Neftchi Fergana",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/36256/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "LaLiga 2",
-            "start_time": "07/12/2026 23:00:00 +0530",
-            "team_a": "Córdoba",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2850/image",
-            "team_b": "UD Las Palmas",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/6577/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "streams": [],
-        "title": "LaLiga 2"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "07/12/2026 21:30:00 +0530",
-            "team_a": "Al-Qadsiah",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/56027/image",
-            "team_b": "Al Shamal SC",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/170366/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Elite"
     },
     {
         "category": "Football",
@@ -1741,62 +1605,6 @@
         "category": "Football",
         "event_info": {
             "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "LaLiga 2",
-            "start_time": "07/12/2026 20:45:00 +0530",
-            "team_a": "Burgos Club de Fútbol",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2854/image",
-            "team_b": "Cádiz",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/4488/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "LaLiga 2"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "07/12/2026 19:15:00 +0530",
-            "team_a": "Pakhtakor Tashkent",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/34310/image",
-            "team_b": "Tractor FC",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/53715/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "Trendyol 1.Lig",
-            "start_time": "07/12/2026 22:30:00 +0530",
-            "team_a": "Esenler Erokspor",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/262480/image",
-            "team_b": "Pendikspor",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/7032/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/98/image/dark",
-        "streams": [],
-        "title": "Trendyol 1.Lig"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
             "event_name": "Scottish Premiership",
             "start_time": "08/12/2026 01:30:00 +0530",
             "team_a": "Hibernian",
@@ -1806,64 +1614,30 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "streams": [],
-        "title": "Scottish Premiership"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "07/12/2026 20:30:00 +0530",
-            "team_a": "Mali U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/203876/image",
-            "team_b": "Senegal U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/323076/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "streams": [],
-        "title": "U17 World Championship"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "Serie A",
-            "start_time": "07/12/2026 23:00:00 +0530",
-            "team_a": "Venezia",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2688/image",
-            "team_b": "Sassuolo",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2793/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "streams": [],
-        "title": "Serie A"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "07/12/2026 23:45:00 +0530",
-            "team_a": "Al-Sadd",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/39733/image",
-            "team_b": "Al-Quwa Al-Jawiya",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/213877/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
         "streams": [
+            {
+                "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+                "name": "beIN SPORTS - AQ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+                "name": "SPORTDIGITAL FUSSBALL AQ ",
+                "token_api": ""
+            },
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
+                "link": "http://193.47.62.55/hls/F666QQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "name": "SD STREAM",
                 "token_api": ""
             }
         ],
-        "title": "AFC Champions League Elite"
+        "title": "Scottish Premiership"
     },
     {
         "category": "Football",
@@ -1885,78 +1659,6 @@
         "category": "Football",
         "event_info": {
             "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "07/12/2026 19:30:00 +0530",
-            "team_a": "Italy U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/22616/image",
-            "team_b": "Brazil U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/22586/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "streams": [],
-        "title": "U17 World Championship"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "07/12/2026 23:45:00 +0530",
-            "team_a": "Al-Hilal",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/21895/image",
-            "team_b": "Al-Ain",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/37082/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "07/12/2026 21:30:00 +0530",
-            "team_a": "Al Wasl",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/47674/image",
-            "team_b": "Al-Ittihad",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/34315/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "07/12/2026 18:30:00 +0530",
-            "team_a": "Japan U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/22618/image",
-            "team_b": "France U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/22474/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "streams": [],
-        "title": "U17 World Championship"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
             "event_name": "Liga Portugal Betclic",
             "start_time": "08/12/2026 01:45:00 +0530",
             "team_a": "FC Alverca",
@@ -1972,38 +1674,6 @@
     {
         "category": "Football",
         "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "Saudi Pro League",
-            "start_time": "07/12/2026 19:10:00 +0530",
-            "team_a": "Abha",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/168090/image",
-            "team_b": "Al-Kholood",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/269199/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "streams": [],
-        "title": "Saudi Pro League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "U17 World Championship",
-            "start_time": "07/12/2026 21:30:00 +0530",
-            "team_a": "Spain U17",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/22479/image",
-            "team_b": "Argentina U17",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/22576/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "streams": [],
-        "title": "U17 World Championship"
-    },
-    {
-        "category": "Football",
-        "event_info": {
             "end_time": "08/12/2026 05:30:00 +0530",
             "event_name": "UEFA Champions League",
             "start_time": "09/12/2026 01:30:00 +0530",
@@ -2014,7 +1684,15 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "UEFA Champions League"
     },
     {
@@ -2094,15 +1772,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "UEFA Champions League"
     },
     {
@@ -2134,7 +1804,15 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "AFC Champions League Two"
     },
     {
@@ -2150,15 +1828,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "UEFA Champions League"
     },
     {
@@ -2190,7 +1860,15 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "UEFA Youth League"
     },
     {
@@ -2206,15 +1884,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "UEFA Champions League"
     },
     {
@@ -2310,15 +1980,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "UEFA Champions League"
     },
     {
@@ -2398,15 +2060,199 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "UEFA Champions League"
+    },
+    {
+        "category": "Basketball",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "NBA",
+            "start_time": "08/12/2026 06:00:00 +0530",
+            "team_a": "Toronto Raptors",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3433/image",
+            "team_b": "Charlotte Hornets",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3430/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "streams": [],
+        "title": "NBA"
+    },
+    {
+        "category": "Basketball",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "NBA",
+            "start_time": "08/12/2026 06:30:00 +0530",
+            "team_a": "Chicago Bulls",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3409/image",
+            "team_b": "Brooklyn Nets",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3436/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "streams": [],
+        "title": "NBA"
+    },
+    {
+        "category": "Basketball",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "NBA",
+            "start_time": "08/12/2026 05:30:00 +0530",
+            "team_a": "Indiana Pacers",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3419/image",
+            "team_b": "Miami Heat",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3435/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "streams": [],
+        "title": "NBA"
+    },
+    {
+        "category": "Basketball",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "NBA",
+            "start_time": "08/12/2026 06:30:00 +0530",
+            "team_a": "New Orleans Pelicans",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/5539/image",
+            "team_b": "Golden State Warriors",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3428/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "streams": [],
+        "title": "NBA"
+    },
+    {
+        "category": "American football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "NFL",
+            "start_time": "08/12/2026 06:45:00 +0530",
+            "team_a": "Seattle Seahawks",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/4430/image",
+            "team_b": "Dallas Cowboys",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/4392/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "streams": [],
+        "title": "NFL"
+    },
+    {
+        "category": "Hockey",
+        "event_info": {
+            "end_time": "",
+            "event_name": "NHL",
+            "start_time": "08/12/2026 05:30:00 +0530",
+            "team_a": "Tampa Bay Lightning",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3694/image",
+            "team_b": "Columbus Blue Jackets",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3683/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "streams": [],
+        "title": "NHL"
+    },
+    {
+        "category": "Hockey",
+        "event_info": {
+            "end_time": "",
+            "event_name": "NHL",
+            "start_time": "08/12/2026 07:30:00 +0530",
+            "team_a": "Vancouver Canucks",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3692/image",
+            "team_b": "Washington Capitals",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3691/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "streams": [],
+        "title": "NHL"
+    },
+    {
+        "category": "Hockey",
+        "event_info": {
+            "end_time": "",
+            "event_name": "NHL",
+            "start_time": "08/12/2026 05:30:00 +0530",
+            "team_a": "New York Rangers",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3701/image",
+            "team_b": "New Jersey Devils",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3704/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "streams": [],
+        "title": "NHL"
+    },
+    {
+        "category": "Hockey",
+        "event_info": {
+            "end_time": "",
+            "event_name": "NHL",
+            "start_time": "07/12/2026 23:30:00 +0530",
+            "team_a": "New York Islanders",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/3703/image",
+            "team_b": "Colorado Avalanche",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3682/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "streams": [],
+        "title": "NHL"
+    },
+    {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "T20 International",
+            "start_time": "10/12/2026 21:30:00 +0530",
+            "team_a": "South Africa",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+            "team_b": "Bangladesh",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/187744/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+        "streams": [],
+        "title": "T20 International"
+    },
+    {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "T20 International",
+            "start_time": "12/12/2026 18:00:00 +0530",
+            "team_a": "South Africa",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+            "team_b": "Bangladesh",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/187744/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+        "streams": [],
+        "title": "T20 International"
+    },
+    {
+        "category": "Cricket",
+        "event_info": {
+            "end_time": "",
+            "event_name": "T20 International",
+            "start_time": "13/12/2026 18:00:00 +0530",
+            "team_a": "South Africa",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+            "team_b": "Bangladesh",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/187744/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+        "streams": [],
+        "title": "T20 International"
     }
 ]
