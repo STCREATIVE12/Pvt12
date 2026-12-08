@@ -287,8 +287,15 @@
             {
                 "drm_key": "",
                 "drm_scheme": "",
-                "link": "ok",
-                "name": "PLAYZ TV HD",
+                "link": "https://chatgpt.hereisman.net/playlist/58315/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+                "name": "HD SERVER",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "https://pl.playlist6.space/playlist/58315/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+                "name": "HD SERVER",
                 "token_api": ""
             },
             {
@@ -296,27 +303,6 @@
                 "drm_scheme": "",
                 "link": "okOkja ",
                 "name": "SD STREAM ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?|Referer=https://streamscenter.online/&Origin=https://streamscenter.online",
-                "name": "HD SERVER ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "",
-                "name": "HD STREAM ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "",
-                "name": "FHD STREAM ",
                 "token_api": ""
             },
             {
@@ -1447,7 +1433,7 @@
             "team_b_flag": "https://img.sofascore.com/api/v1/team/187755/image"
         },
         "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
         "streams": [
             {
                 "drm_key": "",
@@ -1544,132 +1530,16 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "Big Bash League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "FA Cup",
-            "start_time": "08/12/2026 01:00:00 +0530",
-            "team_a": "Guiseley AFC",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/223/image",
-            "team_b": "Notts County",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/56/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/19/image/dark",
-        "streams": [
-            {
-                "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-                "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-                "name": "TNT SPORTS - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "http://193.47.62.50/hls/HYHYHYQQQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-                "name": "SD STREAM",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-                "name": "TAPMAD - AQ",
-                "token_api": ""
-            }
-        ],
-        "title": "FA Cup"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "Serie A",
-            "start_time": "08/12/2026 01:15:00 +0530",
-            "team_a": "Fiorentina",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2693/image",
-            "team_b": "Cagliari",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2719/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "streams": [],
-        "title": "Serie A"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "Scottish Premiership",
-            "start_time": "08/12/2026 01:30:00 +0530",
-            "team_a": "Hibernian",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2354/image",
-            "team_b": "Rangers",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2351/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "streams": [
-            {
-                "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-                "drm_scheme": "clearkey",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-                "name": "beIN SPORTS - AQ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-                "drm_scheme": "clearkey",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-                "name": "SPORTDIGITAL FUSSBALL AQ ",
-                "token_api": ""
-            },
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "http://193.47.62.55/hls/F666QQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-                "name": "SD STREAM",
-                "token_api": ""
-            }
-        ],
-        "title": "Scottish Premiership"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "LaLiga",
-            "start_time": "08/12/2026 01:30:00 +0530",
-            "team_a": "Sevilla",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/2833/image",
-            "team_b": "Málaga CF",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/2830/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "streams": [],
-        "title": "LaLiga"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "07/12/2026 05:30:00 +0530",
-            "event_name": "Liga Portugal Betclic",
-            "start_time": "08/12/2026 01:45:00 +0530",
-            "team_a": "FC Alverca",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/190328/image",
-            "team_b": "Moreirense",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3014/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "streams": [],
-        "title": "Liga Portugal Betclic"
     },
     {
         "category": "Football",
@@ -1684,15 +1554,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "UEFA Champions League"
     },
     {
@@ -1708,7 +1570,15 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "UEFA Champions League"
     },
     {
@@ -1756,7 +1626,15 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "UEFA Champions League"
     },
     {
@@ -1795,30 +1673,6 @@
         "category": "Football",
         "event_info": {
             "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Two",
-            "start_time": "08/12/2026 21:30:00 +0530",
-            "team_a": "Al-Hussein Irbid",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/117204/image",
-            "team_b": "Al Seeb SC",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/71044/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
-        "title": "AFC Champions League Two"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
             "event_name": "UEFA Champions League",
             "start_time": "09/12/2026 01:30:00 +0530",
             "team_a": "FC Bayern München",
@@ -1844,7 +1698,15 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "UEFA Youth League"
     },
     {
@@ -1860,15 +1722,7 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "streams": [
-            {
-                "drm_key": "",
-                "drm_scheme": "",
-                "link": "Ok",
-                "name": "PlayZ TV Live",
-                "token_api": ""
-            }
-        ],
+        "streams": [],
         "title": "UEFA Youth League"
     },
     {
@@ -1886,38 +1740,6 @@
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
         "streams": [],
         "title": "UEFA Champions League"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Two",
-            "start_time": "08/12/2026 21:30:00 +0530",
-            "team_a": "Al-Shorta",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/61532/image",
-            "team_b": "East Bengal FC",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/40655/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Two"
-    },
-    {
-        "category": "Football",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "AFC Champions League Elite",
-            "start_time": "08/12/2026 21:30:00 +0530",
-            "team_a": "Al-Gharafa",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/34312/image",
-            "team_b": "Al-Nassr",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/23400/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "streams": [],
-        "title": "AFC Champions League Elite"
     },
     {
         "category": "Football",
@@ -1948,7 +1770,15 @@
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "streams": [],
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
         "title": "UEFA Champions League"
     },
     {
@@ -2064,143 +1894,15 @@
         "title": "UEFA Champions League"
     },
     {
-        "category": "Basketball",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "NBA",
-            "start_time": "08/12/2026 06:00:00 +0530",
-            "team_a": "Toronto Raptors",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3433/image",
-            "team_b": "Charlotte Hornets",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3430/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [],
-        "title": "NBA"
-    },
-    {
-        "category": "Basketball",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "NBA",
-            "start_time": "08/12/2026 06:30:00 +0530",
-            "team_a": "Chicago Bulls",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3409/image",
-            "team_b": "Brooklyn Nets",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3436/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [],
-        "title": "NBA"
-    },
-    {
-        "category": "Basketball",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "NBA",
-            "start_time": "08/12/2026 05:30:00 +0530",
-            "team_a": "Indiana Pacers",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3419/image",
-            "team_b": "Miami Heat",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3435/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [],
-        "title": "NBA"
-    },
-    {
-        "category": "Basketball",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "NBA",
-            "start_time": "08/12/2026 06:30:00 +0530",
-            "team_a": "New Orleans Pelicans",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/5539/image",
-            "team_b": "Golden State Warriors",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3428/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [],
-        "title": "NBA"
-    },
-    {
-        "category": "American football",
-        "event_info": {
-            "end_time": "08/12/2026 05:30:00 +0530",
-            "event_name": "NFL",
-            "start_time": "08/12/2026 06:45:00 +0530",
-            "team_a": "Seattle Seahawks",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/4430/image",
-            "team_b": "Dallas Cowboys",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/4392/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "streams": [],
-        "title": "NFL"
-    },
-    {
         "category": "Hockey",
         "event_info": {
-            "end_time": "",
-            "event_name": "NHL",
-            "start_time": "08/12/2026 05:30:00 +0530",
-            "team_a": "Tampa Bay Lightning",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3694/image",
-            "team_b": "Columbus Blue Jackets",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3683/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [],
-        "title": "NHL"
-    },
-    {
-        "category": "Hockey",
-        "event_info": {
-            "end_time": "",
+            "end_time": "08/12/2026 05:30:00 +0530",
             "event_name": "NHL",
             "start_time": "08/12/2026 07:30:00 +0530",
             "team_a": "Vancouver Canucks",
             "team_a_flag": "https://img.sofascore.com/api/v1/team/3692/image",
             "team_b": "Washington Capitals",
             "team_b_flag": "https://img.sofascore.com/api/v1/team/3691/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [],
-        "title": "NHL"
-    },
-    {
-        "category": "Hockey",
-        "event_info": {
-            "end_time": "",
-            "event_name": "NHL",
-            "start_time": "08/12/2026 05:30:00 +0530",
-            "team_a": "New York Rangers",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3701/image",
-            "team_b": "New Jersey Devils",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3704/image"
-        },
-        "id": 1,
-        "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "streams": [],
-        "title": "NHL"
-    },
-    {
-        "category": "Hockey",
-        "event_info": {
-            "end_time": "",
-            "event_name": "NHL",
-            "start_time": "07/12/2026 23:30:00 +0530",
-            "team_a": "New York Islanders",
-            "team_a_flag": "https://img.sofascore.com/api/v1/team/3703/image",
-            "team_b": "Colorado Avalanche",
-            "team_b_flag": "https://img.sofascore.com/api/v1/team/3682/image"
         },
         "id": 1,
         "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
@@ -2254,5 +1956,213 @@
         "image": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
         "streams": [],
         "title": "T20 International"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "AFC Champions League Two",
+            "start_time": "08/12/2026 21:30:00 +0530",
+            "team_a": "Al-Shorta",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/61532/image",
+            "team_b": "East Bengal FC",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/40655/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "streams": [],
+        "title": "AFC Champions League Two"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "AFC Champions League Two",
+            "start_time": "08/12/2026 21:30:00 +0530",
+            "team_a": "Al-Hussein Irbid",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/117204/image",
+            "team_b": "Al Seeb SC",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/71044/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "streams": [],
+        "title": "AFC Champions League Two"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "AFC Champions League Elite",
+            "start_time": "08/12/2026 21:30:00 +0530",
+            "team_a": "Al-Gharafa",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/34312/image",
+            "team_b": "Al-Nassr",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/23400/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "streams": [],
+        "title": "AFC Champions League Elite"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "AFC Champions League Elite",
+            "start_time": "08/12/2026 23:45:00 +0530",
+            "team_a": "Al-Ahli",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/34469/image",
+            "team_b": "Shabab Al-Ahli Dubai",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/264111/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "AFC Champions League Elite"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:15:00 +0530",
+            "team_a": "Wrexham",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/64/image",
+            "team_b": "Charlton Athletic",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/47/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [],
+        "title": "Championship"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:15:00 +0530",
+            "team_a": "Millwall",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/25/image",
+            "team_b": "Sheffield United",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/15/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [],
+        "title": "Championship"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:15:00 +0530",
+            "team_a": "West Bromwich Albion",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/8/image",
+            "team_b": "Cardiff City",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/61/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [],
+        "title": "Championship"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:15:00 +0530",
+            "team_a": "Queens Park Rangers",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/1/image",
+            "team_b": "Wolverhampton",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/3/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [],
+        "title": "Championship"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:30:00 +0530",
+            "team_a": "Birmingham City",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/9/image",
+            "team_b": "Watford",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/24/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [],
+        "title": "Championship"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:30:00 +0530",
+            "team_a": "West Ham United",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/37/image",
+            "team_b": "Middlesbrough",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/36/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [],
+        "title": "Championship"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:15:00 +0530",
+            "team_a": "Swansea City",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/74/image",
+            "team_b": "Bolton Wanderers",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/5/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [],
+        "title": "Championship"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "08/12/2026 05:30:00 +0530",
+            "event_name": "Championship",
+            "start_time": "09/12/2026 01:15:00 +0530",
+            "team_a": "Blackburn Rovers",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/46/image",
+            "team_b": "Norwich City",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/263/image"
+        },
+        "id": 1,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "streams": [
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "Ok",
+                "name": "PlayZ TV Live",
+                "token_api": ""
+            }
+        ],
+        "title": "Championship"
     }
 ]
